@@ -1,0 +1,9 @@
+groq
+sounddevice
+numpy
+keyboard
+psutil
+pycaw
+comtypes
+pillow
+python-dotenv
